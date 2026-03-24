@@ -22,11 +22,11 @@ This project demonstrates reinforcement learning with:
 
 Sample run on FlappyBird-v0:
 
-[Inference] Episode 1 → Reward: 293.59999999999883
-[Inference] Episode 2 → Reward: 13.69999999999997
-[Inference] Episode 3 → Reward: 264.89999999999367
-[Inference] Episode 4 → Reward: 376.9000000000137
-[Inference] Episode 5 → Reward: 572.9000000000486
+*[Inference] Episode 1 → Reward: 293.59999999999883
+*[Inference] Episode 2 → Reward: 13.69999999999997
+*[Inference] Episode 3 → Reward: 264.89999999999367
+*[Inference] Episode 4 → Reward: 376.9000000000137
+*[Inference] Episode 5 → Reward: 572.9000000000486
 
 
 ## 🧠 Model Architecture
